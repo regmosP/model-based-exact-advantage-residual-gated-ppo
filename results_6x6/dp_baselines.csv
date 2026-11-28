@@ -1,0 +1,5 @@
+algorithm,start_value,iterations,bellman_residual
+policy_iteration,0.8270344949672815,11,0.0
+value_iteration,0.8270344949672815,11,0.0
+policy_iteration_greedy_policy,0.8270344949672815,11,0.0
+value_iteration_greedy_policy,0.8270344949672815,11,0.0

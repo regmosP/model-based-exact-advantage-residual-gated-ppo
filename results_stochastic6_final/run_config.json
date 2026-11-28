@@ -1,0 +1,40 @@
+{
+  "env": "stochastic_gridworld",
+  "size": 6,
+  "gamma": 0.99,
+  "horizon": 80,
+  "updates": 180,
+  "seeds": 5,
+  "episodes_per_update": 16,
+  "ppo_epochs": 8,
+  "critic_epochs": 20,
+  "lr": 0.03,
+  "clip_eps": 0.2,
+  "entropy_coef": 0.01,
+  "gae_lambda": 0.95,
+  "eval_episodes": 50,
+  "final_eval_episodes": 2000,
+  "target_kl": 0.03,
+  "slip_prob": 0.2,
+  "variants": [
+    "ppo",
+    "brg_critic",
+    "brg_ppo"
+  ],
+  "residual_tol": 0.001,
+  "max_eval_sweeps": 100,
+  "output": "results_stochastic6_final",
+  "mdp": {
+    "n_states": 36,
+    "n_actions": 4,
+    "gamma": 0.99,
+    "horizon": 80
+  },
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}
